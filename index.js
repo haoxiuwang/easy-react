@@ -243,28 +243,28 @@ function memo(ComponentFn) {
     if (cached) return cached[1];
     const element = new Component(ComponentFn, props);
     comp.memos.push([key, element]);
-    return element;
- import { useState } from "react"
-
+    return element;    
+  }
+}
 // -------------------- useReducer --------------------
-function useReducer(reducer,init){
-    const [ctx] = useState(init?init:{})
-    const [_,refresh] = useState(false)
-    ctx.refresh = ()=>{refresh(_=>!_)}
-    ctx.refreshAsync = ()=>{
-        setTimeout(()=>{ctx.refresh()})
-    }
-    ctx.dispatch = async (action)=>{
-        await reducer(ctx,action)
-        ctx.refresh()
-    }
-    ctx._dispatch = async (action)=>{
-        await reducer(ctx,action)        
-    }
-    return ctx
-} };
+function useReducer(reducer, init) {
+  const [ctx] = useState(init ? init : {})
+  const [_, refresh] = useState(false)
+  ctx.refresh = () => { refresh(_ => !_) }
+  ctx.refreshAsync = () => {
+    setTimeout(() => { ctx.refresh() })
+  }
+  ctx.dispatch = async (action) => {
+    await reducer(ctx, action)
+    ctx.refresh()
+  }
+  ctx._dispatch = async (action) => {
+    await reducer(ctx, action)
+  }
+  return ctx
 }
 
-// -------------------- Export --------------------
-export default { createElement };
-export { useState, useEffect, useRef, useMemo, useCallback, memo, createContext, useReducer };
+
+  // -------------------- Export --------------------
+  export default { createElement };
+  export { useState, useEffect, useRef, useMemo, useCallback, memo, createContext, useReducer };

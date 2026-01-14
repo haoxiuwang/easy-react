@@ -1,6 +1,6 @@
 {
-  "name": "Easy-React",
-  "version": "1.0.0",
+  "name": "@whxcctv/easy-react",
+  "version": "1.0.1",
   "description": "A lightweight, educational re-implementation of React with hooks, virtual DOM, diffing, context, memo, and reducers.",
   "main": "index.js",
   "type": "module",
@@ -13,8 +13,5 @@
     "jsx"
   ],
   "author": "Peter Wang",
-  "license": "MIT",
-  "devDependencies": {
-    "vite": "^7.2.4"
-  }
+  "license": "MIT"
 }
