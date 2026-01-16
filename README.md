@@ -64,18 +64,18 @@ Easy React is a single-file library.
 Simply include it in your project:
 
 ```js
-import MiniReact from './mini-react.js';
-const { createElement } = MiniReact;
+import React from '@whxcctv/easy-react';
+const { createElement } = React;
 ```
 
 If you use JSX:
 ```js
-/** @jsx MiniReact.createElement */
+/** @jsx React.createElement */
 ```
 ## 🚀 Quick Start
 
 ```js
-import MiniReact, { useState } from './mini-react.js';
+import React, { useState } from '@whxcctv/easy-react';
 
 function Counter() {
   const [count, setCount] = useState(0);
@@ -89,7 +89,7 @@ function Counter() {
 }
 
 document.body.appendChild(
-  MiniReact.createElement(Counter).render()
+  React.createElement(Counter).render()
 );
 ```
 
@@ -242,7 +242,7 @@ If you want to extend the project, here are natural next steps:
 
 - DevTools inspector overlay
 
-- Renderers (e.g., MiniReact-DOM, MiniReact-Native)
+- Renderers (e.g., React-DOM, React-Native)
 
 I can help you implement any of these if you'd like.
 

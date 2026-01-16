@@ -1,6 +1,6 @@
 {
   "name": "@whxcctv/easy-react",
-  "version": "1.0.1",
+  "version": "1.0.6",
   "description": "A lightweight, educational re-implementation of React with hooks, virtual DOM, diffing, context, memo, and reducers.",
   "main": "index.js",
   "type": "module",

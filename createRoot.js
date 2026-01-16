@@ -1,10 +1,9 @@
-export default function createRoot(){
-    let app = document.querySelector("#app")
+export default function createRoot(app){    
     return {
         render(root_component){
             const node = root_component.render()
             app.innerHTML = ""
-            app.appendChild(node.render())
+            app.appendChild(node)
         }
     }
 }
